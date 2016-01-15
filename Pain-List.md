@@ -1,6 +1,5 @@
 following the whole stuff, I remember, which went wrong or if learned
 
-* missing time
 * Theming wordpress => style.css
 * own pages
 * making menus available
@@ -31,3 +30,6 @@ following the whole stuff, I remember, which went wrong or if learned
 * make background graphics full size without JS
 * responsive stuff at all
 ** differnce between mobile and desktop
+
+# Others
+* time (responsibilities at political party position)
