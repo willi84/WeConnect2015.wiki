@@ -30,6 +30,7 @@ following the whole stuff, I remember, which went wrong or if learned
 * make background graphics full size without JS
 * responsive stuff at all
 ** differnce between mobile and desktop
+* Designing more-button (padding, width etc.) => just used MDL-Button
 
 # Others
 * time (responsibilities at political party position)
