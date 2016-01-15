@@ -10,6 +10,8 @@ following the whole stuff, I remember, which went wrong or if learned
 * basic config of grunt-process
   * make available to mobile during development
   * notifcations
+  * browsersync on MS machines
+  * pm2 on MS machines => doesnt worked
 * grunt-watch doesnt reacted when starting => wrong config
 * Browsersync scrolling doesnt work => is still so (problem of MDL Layout)
 * stickyHeadline
