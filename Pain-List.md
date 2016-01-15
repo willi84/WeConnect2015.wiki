@@ -1,0 +1,16 @@
+following the whole stuff, I remember, which went wrong or if learned
+
+
+* Theming wordpress => style.css
+* own pages
+* making menus available
+* try to put it under one menu => didnt got it
+* wrong MDL grid make overflow scrollbars
+* basic config of grunt-process
+* grunt-watch doesnt reacted when starting => wrong config
+* Browsersync scrolling doesnt work => is still so (problem of MDL Layout)
+* stickyHeadline
+* bring design to grid
+* how to design headline  sticky => a lot of overflow issues
+* animate SVG graphics without CSS => have to use JS => found nice JS 
+* config AWS server with nginx (thought apache),  db, acces via ssh, uploading images, uploading theme (wrong rights)
