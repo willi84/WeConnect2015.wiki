@@ -1,6 +1,6 @@
 following the whole stuff, I remember, which went wrong or if learned
 
-
+* missing time
 * Theming wordpress => style.css
 * own pages
 * making menus available
@@ -24,6 +24,10 @@ following the whole stuff, I remember, which went wrong or if learned
 * config custom_post_types right (with own url rewriting)
 * creating own menu => tried to delete an closing ul from demo
 * pagination of blog posts
-* responsive stuff
-** make background graphics full size without JS
+* starting SVG Animation first when its scrollto the position
+
+# Layout
+* Activities block => getting 5 Elements to Grid
+* make background graphics full size without JS
+* responsive stuff at all
 ** differnce between mobile and desktop
