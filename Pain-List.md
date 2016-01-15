@@ -14,3 +14,7 @@ following the whole stuff, I remember, which went wrong or if learned
 * how to design headline  sticky => a lot of overflow issues
 * animate SVG graphics without CSS => have to use JS => found nice JS 
 * config AWS server with nginx (thought apache),  db, acces via ssh, uploading images, uploading theme (wrong rights)
+* Typekit problems
+* config includes of js and css into functions.php
+* config custom_post_types right (with own url rewriting)
+* creating own menu => tried to delte an </ul> from demo
