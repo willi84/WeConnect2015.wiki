@@ -12,6 +12,7 @@ following the whole stuff, I remember, which went wrong or if learned
   * notifcations
   * browsersync on MS machines
   * pm2 on MS machines => doesnt worked
+  * ignoring wrong pathes
 * grunt-watch doesnt reacted when starting => wrong config
 * Browsersync scrolling doesnt work => is still so (problem of MDL Layout)
 * stickyHeadline
@@ -21,6 +22,7 @@ following the whole stuff, I remember, which went wrong or if learned
 * config AWS server with nginx (thought apache),  db, acces via ssh, uploading images, uploading theme (wrong rights)
 * Typekit problems
 * config includes of js and css into functions.php
+  * problems with cache and wrong pathes
 * config custom_post_types right (with own url rewriting)
 * creating own menu => tried to delete an closing ul from demo
 * pagination of blog posts
