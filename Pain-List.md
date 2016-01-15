@@ -7,6 +7,7 @@ following the whole stuff, I remember, which went wrong or if learned
 * try to put it under one menu => didnt got it
 * wrong MDL grid make overflow scrollbars
 * basic config of grunt-process
+** make available to mobile during development
 * grunt-watch doesnt reacted when starting => wrong config
 * Browsersync scrolling doesnt work => is still so (problem of MDL Layout)
 * stickyHeadline
@@ -18,3 +19,7 @@ following the whole stuff, I remember, which went wrong or if learned
 * config includes of js and css into functions.php
 * config custom_post_types right (with own url rewriting)
 * creating own menu => tried to delete an closing ul from demo
+* pagination of blog posts
+* responsive stuff
+** make background graphics full size without JS
+** differnce between mobile and desktop
