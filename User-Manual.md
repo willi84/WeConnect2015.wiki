@@ -19,18 +19,19 @@ Dashboard > Events
 currently not editable
 
 ## Portfolios
-The three section at start page are "Portfolios" and sorted by date
+* The three section at start page are "Portfolios" and sorted by date
+* the portfolio categories are important for the type of section and color
 
-### Infografik ("How it Works)
+### Section: Infografik ("How it Works)
 * Infografik animation is currently not editable
 * the text and headline above u can edit: Dashboard > Portfolios > "How it works"-Post
 
-### About us-Section
+### Section: "About us"
 * Dashboard > Activities:  for editing the two bottom text sections
 * the icons are not currently not editable
 * top text & headline section: Dashboard > Portfolios > "About us"-Post
 
-### Team Members ("Who we are")
+### Section: Team Members ("Who we are")
 * Dashboard > Team Members
 * Create a post with headline and text
 * Image: by adding a feature Image (right bottom)
