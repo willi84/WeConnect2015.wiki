@@ -7,7 +7,8 @@ following the whole stuff, I remember, which went wrong or if learned
 * try to put it under one menu => didnt got it
 * wrong MDL grid make overflow scrollbars
 * basic config of grunt-process
-** make available to mobile during development
+  * make available to mobile during development
+  * notifcations
 * grunt-watch doesnt reacted when starting => wrong config
 * Browsersync scrolling doesnt work => is still so (problem of MDL Layout)
 * stickyHeadline
