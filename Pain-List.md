@@ -1,4 +1,5 @@
 following the whole stuff, I remember, which went wrong or if learned
+* every topic took days by its own
 
 * Theming wordpress => style.css
 * own pages
