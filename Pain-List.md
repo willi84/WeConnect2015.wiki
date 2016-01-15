@@ -6,6 +6,7 @@ following the whole stuff, I remember, which went wrong or if learned
 * making menus available
 * try to put it under one menu => didnt got it
 * wrong MDL grid make overflow scrollbars
+  * bring Material to wordpress
 * basic config of grunt-process
   * make available to mobile during development
   * notifcations
