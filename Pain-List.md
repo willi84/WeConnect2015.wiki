@@ -17,4 +17,4 @@ following the whole stuff, I remember, which went wrong or if learned
 * Typekit problems
 * config includes of js and css into functions.php
 * config custom_post_types right (with own url rewriting)
-* creating own menu => tried to delte an </ul> from demo
+* creating own menu => tried to delete an </ul> from demo
